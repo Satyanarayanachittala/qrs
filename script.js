@@ -5,10 +5,10 @@ const PHONE_2 = "7013392369"; // secondary contact phone number (10 digits)
 // Edit price, unit and names here. For a real photo, put it in the images
 // folder and set image: "images/yourfile.jpg". Empty = drawn jar.
 const PRODUCTS = [
-  { type: "oil", en: "Groundnut Oil", te: "వేరుశనగ నూనె", descEn: "Rich aroma for daily cooking", descTe: "రోజువారీ వంటకు రుచికరమైన నూనె", unit: "1 L", price: 280, color: "#e3a008", image: "images/groundnut-oil.jpg" },
-  { type: "oil", en: "Sesame Oil", te: "నువ్వుల నూనె", descEn: "Pure traditional gingelly oil", descTe: "స్వచ్ఛమైన సాంప్రదాయ నువ్వుల నూనె", unit: "1 L", price: 420, color: "#92400e", image: "images/sesame-oil.jpg" },
-  { type: "oil", en: "Coconut Oil", te: "కొబ్బరి నూనె", descEn: "Fresh Konaseema coconut oil", descTe: "తాజా కోనసీమ కొబ్బరి నూనె", unit: "1 L", price: 380, color: "#d9d3b0", image: "images/coconut-oil.jpg" },
-  { type: "oil", en: "Castor Oil", te: "ఆముదం", descEn: "Pure cold-pressed castor oil", descTe: "స్వచ్ఛమైన గానుగ ఆముదం", unit: "1 L", price: 340, color: "#c99b38", image: "" },
+  { type: "oil", en: "Sesame Oil", te: "నువ్వుల నూనె", descEn: "Pure traditional gingelly oil", descTe: "స్వచ్ఛమైన సాంప్రదాయ నువ్వుల నూనె", unit: "1 L", price: 440, color: "#92400e", image: "images/sesame-oil.jpg" },
+  { type: "oil", en: "Groundnut Oil", te: "వేరుశనగ నూనె", descEn: "Rich aroma for daily cooking", descTe: "రోజువారీ వంటకు రుచికరమైన నూనె", unit: "1 L", price: 340, color: "#e3a008", image: "images/groundnut-oil.jpg" },
+  { type: "oil", en: "Coconut Oil", te: "కొబ్బరి నూనె", descEn: "Fresh Konaseema coconut oil", descTe: "తాజా కోనసీమ కొబ్బరి నూనె", unit: "1 L", price: 360, color: "#d9d3b0", image: "images/coconut-oil.jpg" },
+  { type: "oil", en: "Black Sesame Oil", te: "నల్ల నువ్వుల నూనె", descEn: "Pure cold-pressed black sesame oil", descTe: "స్వచ్ఛమైన గానుగ నల్ల నువ్వుల నూనె", unit: "1 L", price: 320, color: "#3b2314", image: "" },
   { type: "pickle", en: "Mango Avakaya", te: "మామిడి ఆవకాయ", descEn: "Classic spiced mango pickle", descTe: "సాంప్రదాయ ఆంధ్ర మామిడి ఆవకాయ", prices: [{ unit: "500 g", price: 200 }, { unit: "1 kg", price: 400 }], color: "#c2410c", image: "images/avakaya.jpg" },
   { type: "pickle", en: "Gongura Pickle", te: "గోంగూర పచ్చడి", descEn: "Tangy Andhra sorrel leaf pickle", descTe: "పుల్లని కమ్మని గోంగూర పచ్చడి", prices: [{ unit: "500 g", price: 200 }, { unit: "1 kg", price: 400 }], color: "#3f6212", image: "images/gongura-pickle.jpg" },
   { type: "pickle", en: "Tomato Pickle", te: "టమాటా పచ్చడి", descEn: "Rich & spicy tomato masala", descTe: "ఘాటైన రుచికరమైన టమాటా పచ్చడి", prices: [{ unit: "500 g", price: 200 }, { unit: "1 kg", price: 400 }], color: "#b91c1c", image: "images/tomato-pickle.jpg" },
@@ -16,11 +16,14 @@ const PRODUCTS = [
   { type: "pickle", en: "Red Chilli Pickle", te: "పండు మిరపకాయ పచ్చడి", descEn: "Bold ripe red chilli blend", descTe: "కారం ఘాటైన పండు మిరపకాయ పచ్చడి", prices: [{ unit: "500 g", price: 200 }, { unit: "1 kg", price: 400 }], color: "#b91c1c", image: "images/tomato-pickle.jpg" },
   { type: "pickle", en: "Amla Pickle", te: "ఉసిరికాయ పచ్చడి", descEn: "Traditional gooseberry pickle", descTe: "సాంప్రదాయ ఉసిరికాయ పచ్చడి", prices: [{ unit: "500 g", price: 200 }, { unit: "1 kg", price: 400 }], color: "#65a30d", image: "images/tomato-pickle.jpg" },
   { type: "pickle", en: "Ginger Pickle", te: "అల్లం పచ్చడి", descEn: "Sweet, spicy & tangy ginger", descTe: "తీపి, కారం, పులుపు అల్లం పచ్చడి", prices: [{ unit: "500 g", price: 200 }, { unit: "1 kg", price: 400 }], color: "#92400e", image: "images/tomato-pickle.jpg" },
-  { type: "pickle", en: "Garlic Pickle", te: "వెల్లుల్లి పచ్చడి", descEn: "Aromatic garlic masala pickle", descTe: "సువాసనగల వెల్లుల్లి మసాలా పచ్చడి", prices: [{ unit: "500 g", price: 200 }, { unit: "1 kg", price: 400 }], color: "#c2410c", image: "images/tomato-pickle.jpg" }
+  { type: "pickle", en: "Garlic Pickle", te: "వెల్లుల్లి పచ్చడి", descEn: "Aromatic garlic masala pickle", descTe: "సువాసనగల వెల్లుల్లి మసాలా పచ్చడి", prices: [{ unit: "500 g", price: 200 }, { unit: "1 kg", price: 400 }], color: "#c2410c", image: "images/tomato-pickle.jpg" },
+  { type: "special", en: "Sunnunda Podi", te: "సున్నుండ పొడి", descEn: "Roasted urad dal sweet powder", descTe: "వేయించిన మినపప్పు సున్నుండ పొడి", unit: "1 kg", price: 400, color: "#8c5a2b", image: "" },
+  { type: "special", en: "Nuvvula Undalu", te: "నువ్వుల ఉండలు", descEn: "Traditional sesame jaggery laddus", descTe: "సాంప్రదాయ బెల్లం నువ్వుల ఉండలు", unit: "1 kg", price: 400, color: "#5c3415", image: "" }
 ];
 const CATEGORIES = [
   { type: "oil", en: "Traditional Oils", te: "సాంప్రదాయ నూనెలు" },
-  { type: "pickle", en: "Homemade Pickles", te: "ఇంట్లో చేసిన పచ్చళ్లు" }
+  { type: "pickle", en: "Homemade Pickles", te: "ఇంట్లో చేసిన పచ్చళ్లు" },
+  { type: "special", en: "Special Items", te: "ప్రత్యేక పదార్థాలు" }
 ];
 const PICKLE_PREVIEW = 4; // number of pickles shown before clicking "View more"
 
@@ -57,6 +60,33 @@ function art(p) {
       <ellipse cx="50" cy="89" rx="20" ry="3" fill="#000" opacity=".1"/>
     </svg>`;
   }
+  if (p.type === "special") {
+    if (p.en.includes("Podi")) {
+      return `<svg viewBox="0 0 100 100" aria-hidden="true">
+        <ellipse cx="50" cy="80" rx="30" ry="6" fill="#000" opacity=".12"/>
+        <path d="M22 50Q50 20 78 50Z" fill="${p.color}"/>
+        <path d="M28 48Q50 28 72 48Z" fill="#b3824c" opacity=".6"/>
+        <circle cx="44" cy="40" r="2" fill="#5c3415"/>
+        <circle cx="54" cy="36" r="1.8" fill="#5c3415"/>
+        <circle cx="59" cy="44" r="1.8" fill="#5c3415"/>
+        <path d="M16 50h68c-2 22-14 32-34 32S18 72 16 50z" fill="#ede4d2" stroke="#8a5a32" stroke-width="2.5"/>
+        <ellipse cx="50" cy="50" rx="34" ry="7" fill="none" stroke="#8a5a32" stroke-width="2"/>
+      </svg>`;
+    }
+    return `<svg viewBox="0 0 100 100" aria-hidden="true">
+      <ellipse cx="50" cy="80" rx="32" ry="6" fill="#000" opacity=".12"/>
+      <ellipse cx="50" cy="74" rx="32" ry="8" fill="#ede4d2" stroke="#8a5a32" stroke-width="2"/>
+      <circle cx="36" cy="60" r="15" fill="${p.color}"/>
+      <circle cx="64" cy="60" r="15" fill="${p.color}"/>
+      <circle cx="50" cy="42" r="15" fill="#70401c"/>
+      <circle cx="46" cy="37" r="2" fill="#f3dfc1"/>
+      <circle cx="54" cy="41" r="1.8" fill="#f3dfc1"/>
+      <circle cx="33" cy="57" r="1.8" fill="#f3dfc1"/>
+      <circle cx="66" cy="56" r="1.8" fill="#f3dfc1"/>
+      <circle cx="40" cy="65" r="1.6" fill="#f3dfc1"/>
+      <circle cx="60" cy="64" r="1.6" fill="#f3dfc1"/>
+    </svg>`;
+  }
   return `<svg viewBox="0 0 100 100" aria-hidden="true">
     <ellipse cx="50" cy="88" rx="30" ry="5" fill="#000" opacity=".12"/>
     <path d="M22 46c0-6 5-10 10-12h36c5 2 10 6 10 12v28c0 10-12 16-28 16s-28-6-28-16z" fill="#ede4d2" stroke="#8a5a32" stroke-width="2"/>
@@ -79,7 +109,8 @@ function renderProducts() {
     const allItems = PRODUCTS.filter(p => p.type === cat.type);
     const hasMore = cat.type === "pickle" && allItems.length > PICKLE_PREVIEW;
     const shownItems = (hasMore && !showAllPickles) ? allItems.slice(0, PICKLE_PREVIEW) : allItems;
-    const ribbonClass = cat.type === "pickle" ? "dm-ribbon-pickle" : "dm-ribbon-oil";
+    const ribbonClass = cat.type === "pickle" ? "dm-ribbon-pickle" : cat.type === "special" ? "dm-ribbon-special" : "dm-ribbon-oil";
+    const colClass = cat.type === "special" ? "dm-col dm-col-special" : "dm-col";
     const rows = shownItems.map(p => {
       const priceLines = p.prices
         ? p.prices.map((pr, idx) => `
@@ -113,7 +144,7 @@ function renderProducts() {
         </button>
       </div>` : "";
     return `
-    <div class="dm-col" id="dm-cat-${cat.type}">
+    <div class="${colClass}" id="dm-cat-${cat.type}">
       <div class="dm-col-head">
         <h3 class="dm-ribbon ${ribbonClass}">${t(cat.en, cat.te)}</h3>
       </div>
